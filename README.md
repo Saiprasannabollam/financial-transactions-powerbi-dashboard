@@ -1,2 +1,2 @@
 # financial-transactions-powerbi-dashboard
-Interactive Power BI dashboard analyzing financial transactions with KPIs, spending trends, customer insights, and business intelligence.
+Interactive Power BI dashboard analyzing financial transactions using DAX, Power Query, KPIs, and business intelligence visualizations.
